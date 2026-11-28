@@ -4,8 +4,8 @@
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
     "date": "Sat, 28 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/57505ab6bc21398fc0d1975404dca1a60d74b221-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/bfd80702a660a5deef3d056a315228038910dde5-1405x790.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
   },
   {
     "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -80,6 +80,14 @@
     "content": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management."
   },
   {
+    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "date": "Sat, 28 Nov 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-14-gID_7.png@png",
+    "content": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom."
+  },
+  {
     "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
     "source": "Decrypt",
     "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
@@ -110,14 +118,6 @@
     "date": "Fri, 27 Nov 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-04-gID_7.png@png",
     "content": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated."
-  },
-  {
-    "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-    "date": "Fri, 27 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg@png",
-    "content": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets."
   },
   {
     "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
