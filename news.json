@@ -40,6 +40,14 @@
     "content": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan."
   },
   {
+    "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Mon, 30 Nov 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
+    "content": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model."
+  },
+  {
     "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -72,12 +80,12 @@
     "content": "Core Scientific drew $925 million from the facility to fund data center development, with another $200 million available subject to conditions."
   },
   {
-    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg",
-    "content": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
+    "content": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems."
   },
   {
     "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
@@ -112,12 +120,12 @@
     "content": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum."
   },
   {
-    "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+    "title": "Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png@png",
-    "content": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
@@ -150,13 +158,5 @@
     "date": "Mon, 30 Nov 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Cryptographer Says Anthropic Result Does Not Affect Bitcoin Cryptographer Nadim Kobeissi says Anthropic’s forthcoming Claude-discovered cryptanalysis result is significant but does not affect bitcoin or ethereum as deployed today. This post Cryptographer Says Anthropic Result Does Not Affect Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for November, putting the month on course to be the worst since June 2022, when the collapse of Celsius and Three Arrows Capital dragged the price below $20,000. Bitcoin price opened the month near $78,500. The decline since [&#8230;] This post Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
