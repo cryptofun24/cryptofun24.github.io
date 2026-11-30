@@ -1,5 +1,21 @@
 [
   {
+    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "date": "Mon, 30 Nov 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
+  },
+  {
+    "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+    "date": "Mon, 30 Nov 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e8d20341debedeacac554d42804e8984d5ae12dd-1920x1282.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Agent orders are growing fast, but remain a sliver of commerce: Forter saw 115× year-over-year growth, while agents made 68.3 million blockchain payments worth $3.7 million in Q3."
+  },
+  {
     "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
@@ -24,20 +40,12 @@
     "content": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan."
   },
   {
-    "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b15518ba7673179e317b4dc76d978e8d626b4c1-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood."
-  },
-  {
-    "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b1b82813038fc71a78c078671ff2a6ae68401143-1920x1277.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger.jpg",
+    "content": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network."
   },
   {
     "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
@@ -72,12 +80,20 @@
     "content": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
   },
   {
-    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg",
-    "content": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
+    "content": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December."
+  },
+  {
+    "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+    "date": "Mon, 30 Nov 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png@png",
+    "content": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan."
   },
   {
     "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -104,20 +120,20 @@
     "content": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes."
   },
   {
-    "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+    "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
-    "content": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
-    "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
+    "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
     "date": "Mon, 30 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg@png",
-    "content": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” &#8211; Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” &#8211; Bitcoin’s 2027 Outlook first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
@@ -142,21 +158,5 @@
     "date": "Mon, 30 Nov 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for November, putting the month on course to be the worst since June 2022, when the collapse of Celsius and Three Arrows Capital dragged the price below $20,000. Bitcoin price opened the month near $78,500. The decline since [&#8230;] This post Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC—most of which sits underwater after bitcoin’s worst month since 2022. This post Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI drops it from its indexes. This post Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
