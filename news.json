@@ -1,5 +1,13 @@
 [
   {
+    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission."
+  },
+  {
     "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
@@ -32,12 +40,36 @@
     "content": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
   },
   {
-    "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+    "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/140ea4eedef22aa3b252e5407e6a61d4334a9493-1030x579.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg",
+    "content": "Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes."
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+    "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg",
+    "content": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date."
+  },
+  {
+    "title": "Binance admits delay in firing executive over suspicious transfers",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg",
+    "content": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement."
   },
   {
     "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -48,36 +80,12 @@
     "content": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges."
   },
   {
-    "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
     "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg",
-    "content": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate."
-  },
-  {
-    "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png",
-    "content": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset."
-  },
-  {
-    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp",
-    "content": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
-  },
-  {
-    "title": "ECB digital euro initiative draws interest from 130 institutions",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg",
-    "content": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png@png",
+    "content": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models."
   },
   {
     "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
@@ -110,14 +118,6 @@
     "date": "Tue, 01 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
     "content": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least."
-  },
-  {
-    "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg@png",
-    "content": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks."
   },
   {
     "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
