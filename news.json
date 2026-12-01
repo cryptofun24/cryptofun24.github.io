@@ -1,5 +1,13 @@
 [
   {
+    "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0c7f354b349fc40ffa645c7a28151ceda9c60628-1498x840.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
+  },
+  {
     "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
@@ -32,12 +40,20 @@
     "content": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions."
   },
   {
-    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
+    "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R7Y5ZD9RP8333SM9FACCPR/11111111-1.png",
+    "content": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
+  },
+  {
+    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R8K4XP1F4FFW955Z91MH4F/trump-in-washington.jpg",
+    "content": "Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations."
   },
   {
     "title": "Here’s what happened in crypto today",
@@ -62,22 +78,6 @@
     "date": "Tue, 01 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-learning.jpg",
     "content": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security."
-  },
-  {
-    "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
-    "content": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
-  },
-  {
-    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
-    "content": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
   },
   {
     "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
