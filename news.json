@@ -1,6 +1,30 @@
 [
   {
-    "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+    "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c3595fcb1e49e53ef9a80aadeb7f32d1b60f0bdb-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move."
+  },
+  {
+    "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The restrictions take effect Dec. 1, just as Moscow allows regulated cryptocurrency trading, with exceptions for foreigners working in Russia."
+  },
+  {
+    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0039c52c8e2a7d43da9a54bf827e40105326930e-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "There are now over 70 companies on the registry, including Robinhood, Revolut, Coinbase, Gemini and traditional financial giants like BlackRock and Fidelity."
+  },
+  {
+    "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
     "date": "Tue, 01 Dec 2026",
@@ -16,28 +40,20 @@
     "content": "Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks."
   },
   {
-    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+    "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp",
+    "content": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks."
   },
   {
-    "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today."
-  },
-  {
-    "title": "U.S. Senate committee advances CFTC nominees to final vote",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions."
+    "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg",
+    "content": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft."
   },
   {
     "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
@@ -64,20 +80,20 @@
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
-    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
     "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1.jpg",
-    "content": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+    "content": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return."
   },
   {
-    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
     "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-learning.jpg",
-    "content": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png@png",
+    "content": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme."
   },
   {
     "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
@@ -104,20 +120,12 @@
     "content": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports."
   },
   {
-    "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
-    "content": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems."
-  },
-  {
-    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
-    "content": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December."
+    "title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
+    "date": "Tue, 01 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Russia&#8217;s Largest Bank Sberbank Adds Bitcoin Wallet to Its App Sberbank customers can now open a crypto wallet in the bank's app, with bitcoin, ether and USDT trading rolling out from Dec. 1. T-Bank launched its own wallet the same day. This post Russia&#8217;s Largest Bank Sberbank Adds Bitcoin Wallet to Its App first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
     "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
@@ -150,13 +158,5 @@
     "date": "Tue, 01 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed Coinbase CEO Brian Armstrong said bitcoin has \"probably seen the bottom\" of its four-year cycle and could reach $400,000 or more by 2030, repeating a call he first made when the price was near $77,000. This post Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
-    "date": "Mon, 30 Nov 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom first appeared on Bitcoin Magazine and is written by Patrick Green ."
   }
 ]
