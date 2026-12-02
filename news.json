@@ -1,5 +1,13 @@
 [
   {
+    "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ba7711718abff560f6bffba93947c12093554e65-4498x3000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
+  },
+  {
     "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
@@ -32,12 +40,20 @@
     "content": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out."
   },
   {
-    "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+    "title": "Frozen USD1 from Binance hack returned to exchange",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/03e06f94b8c80f1835d1347c34edababff4e7bb8-2790x1540.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ90NM5VMVPP2RS3Z5411X/paper-airplane-generic-tokens.png",
+    "content": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
+  },
+  {
+    "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp",
+    "content": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
   },
   {
     "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
@@ -64,20 +80,36 @@
     "content": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle."
   },
   {
-    "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg",
-    "content": "Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png",
+    "content": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed."
   },
   {
-    "title": "Dutch cop jailed for stealing crypto using police records",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V9T6YZMP247QF504SAMC10/laundry-washing-crypto-aml-cops-regulation-crime.jpg",
-    "content": "The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg@png",
+    "content": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself."
+  },
+  {
+    "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+    "content": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet."
+  },
+  {
+    "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg@png",
+    "content": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer."
   },
   {
     "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
@@ -88,36 +120,12 @@
     "content": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer."
   },
   {
-    "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+    "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/fbi-decrypt-style-gID_7.jpg@png",
-    "content": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said."
-  },
-  {
-    "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg@png",
-    "content": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter."
-  },
-  {
-    "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png@png",
-    "content": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models."
-  },
-  {
-    "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/amazon-logo-1-gID_7.png@png",
-    "content": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine White House and NSA Say AI Isn&#8217;t an Immediate Threat to Cryptography The White House's cyber office, the NSA and CISA said recent AI discoveries affecting some cryptography do not pose an immediate and widespread threat, days after Anthropic released theoretical lattice papers. This post White House and NSA Say AI Isn&#8217;t an Immediate Threat to Cryptography first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
     "title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
@@ -150,13 +158,5 @@
     "date": "Wed, 02 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs The permitting bill headed to President Trump requires bitcoin miners, AI data centers and other computing sites to pay the full cost of the grid power and infrastructure they need, with no size threshold. This post Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Malaysia&#8217;s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading Halogen's Shariah Bitcoin ETF closed its Bursa Malaysia debut at RM4.22, up 2.4% from its reference price, as just 79,700 ringgit units traded. This post Malaysia&#8217;s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
