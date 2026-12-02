@@ -1,5 +1,37 @@
 [
   {
+    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October."
+  },
+  {
+    "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs."
+  },
+  {
+    "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d0bcf869b837ccf2ce4f7e52ad56475b891e395d-1508x848.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up."
+  },
+  {
+    "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete."
+  },
+  {
     "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
@@ -8,36 +40,20 @@
     "content": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission."
   },
   {
-    "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2f5cb0c0f6d5f289b42230f0ca14cd77e71f0a3-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens."
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
-    "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/13bb2e98aa4550691b1f57fcf2e438257d58cfe6-6000x3375.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
-  },
-  {
-    "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/a6f1ad6c9dfeeeeae1426f948258539df4c3c302-7877x5254.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress."
-  },
-  {
-    "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b17635bfebac96c999445b026ee1dbf672247028-1918x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
+    "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg",
+    "content": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions."
   },
   {
     "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
@@ -45,7 +61,7 @@
     "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Wed, 02 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg",
-    "content": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
+    "content": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
   },
   {
     "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
@@ -56,28 +72,12 @@
     "content": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
     "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Tue, 01 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg",
     "content": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date."
-  },
-  {
-    "title": "Binance admits delay in firing executive over suspicious transfers",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Tue, 01 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg",
-    "content": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement."
   },
   {
     "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
