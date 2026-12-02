@@ -1,5 +1,21 @@
 [
   {
+    "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/38aee79cab59a25bddb2ecd5cdc315881254baff-3024x2113.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source."
+  },
+  {
+    "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/86e4ab3a20491d0b4dc0d92bf9ae58fa82607a1b-5000x3333.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions."
+  },
+  {
     "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
@@ -24,20 +40,28 @@
     "content": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%."
   },
   {
-    "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+    "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/981f113099a5d95dd101524386439043bf2a255f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VEPWQSVTX3SBTKGWZN8Y63/bank-building-hall-entrance-door-fed-1.jpg",
+    "content": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes."
   },
   {
-    "title": "Why crypto companies are rushing to get national bank status",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+    "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7150e9147434709d0f26c49d26f21b2219558bef-2803x1577.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg",
+    "content": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings."
+  },
+  {
+    "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Wed, 02 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5WCFCMYFBV1HM5DA9T73R6P/hi-south-korea-virtual-currency-taxes-explained-basic-knowledge-for-beginners-including-calculation-methods-1.jpg",
+    "content": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors."
   },
   {
     "title": "Frozen USD1 from Binance hack returned to exchange",
@@ -56,28 +80,20 @@
     "content": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
   },
   {
-    "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TT04NRQW5ZT4N0NKF93CJB/thorchain-auction.png",
-    "content": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-brain-hand-gID_7.png@png",
+    "content": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
-    "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png",
-    "content": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bernie-sanders-gID_7.png@png",
+    "content": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans."
   },
   {
     "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
@@ -104,20 +120,12 @@
     "content": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet."
   },
   {
-    "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+    "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
     "date": "Wed, 02 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg@png",
-    "content": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer."
-  },
-  {
-    "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg@png",
-    "content": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets Why are Abu Dhabi and Dubai courting crypto firms? This post BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
@@ -150,13 +158,5 @@
     "date": "Wed, 02 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying needed to bring all-time highs back into contention. This post CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs The permitting bill headed to President Trump requires bitcoin miners, AI data centers and other computing sites to pay the full cost of the grid power and infrastructure they need, with no size threshold. This post Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
