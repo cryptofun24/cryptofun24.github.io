@@ -1,5 +1,13 @@
 [
   {
+    "title": "Cash is getting tight again and the Dollar Index is rallying",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0469313dfda8d51565fcec0eeb87746d4b45ae47-2400x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar."
+  },
+  {
     "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
@@ -32,12 +40,12 @@
     "content": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth."
   },
   {
-    "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/59bc07b4bc22ec60bab2b41026c4883efdb12f2e-1920x1132.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%."
+    "title": "California becomes 14th state to sue Kalshi over sports contracts",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
+    "content": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company."
   },
   {
     "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
@@ -70,14 +78,6 @@
     "date": "Wed, 02 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WA9XQSG19QZDF2YMWXRE3N/hi-the-quantum-gap-why-bitcoin-and-ethereum-are-taking-opposite-paths-on-security.jpg",
     "content": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk."
-  },
-  {
-    "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W189KV8Z6QKGD15QGXGM1M/hi-the-most-famous-financial-pyramids-in-the-crypto-world-1.png",
-    "content": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering."
   },
   {
     "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
