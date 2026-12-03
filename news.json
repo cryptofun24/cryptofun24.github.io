@@ -1,6 +1,38 @@
 [
   {
-    "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift",
+    "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/dd98498dbda09f933fbeac48aac3591d14c0deee-3018x1697.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders."
+  },
+  {
+    "title": "Sequoia backs new crypto trading tech platform Twilight ",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e8f3a7be9c2d460a42743a741a671ec19b8ac9fa-1600x1067.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million."
+  },
+  {
+    "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/17a22400ba8564ddb87b37a6804dbab225691183-4139x2759.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain."
+  },
+  {
+    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/91d56b43354a2042a72ae4de335bb59b7b109544-1392x896.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "Your day-ahead look for Dec. 3, 2026"
+  },
+  {
+    "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
     "date": "Thu, 03 Dec 2026",
@@ -8,36 +40,28 @@
     "content": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster preparations for future quantum threats."
   },
   {
-    "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+    "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1bcd592f86f7d7dc8141a88b98e9022f6df8dc46-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
+    "content": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds."
   },
   {
-    "title": "South Korea delays crypto income tax for fourth time",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+    "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/2da9a6b82dc390b2d695ea5aa81f501be1758c14-1920x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg",
+    "content": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
   },
   {
-    "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/96c55d55f29036ebef0fc42b03f9a33123a0e40b-2181x1100.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings."
-  },
-  {
-    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "content": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
     "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -48,36 +72,36 @@
     "content": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security."
   },
   {
-    "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+    "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 03 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg",
-    "content": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
+    "content": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
   },
   {
-    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg",
-    "content": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg@png",
+    "content": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
   },
   {
-    "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp",
-    "content": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg@png",
+    "content": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
+    "content": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography."
   },
   {
     "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
@@ -96,67 +120,43 @@
     "content": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography."
   },
   {
-    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+    "title": "Before You Sell Bitcoin, Consider More Than the Price",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/markets/before-you-sell-bitcoin-consider-more",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png@png",
-    "content": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Before You Sell Bitcoin, Consider More Than the Price SALT Lending CRO Hunter Albright explains why taxes are only one of the costs Bitcoin holders take on when they sell. This post Before You Sell Bitcoin, Consider More Than the Price first appeared on Bitcoin Magazine and is written by Josh Plischke ."
   },
   {
-    "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+    "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-02-gID_7.jpg@png",
-    "content": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK."
-  },
-  {
-    "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-2-gID_7.png@png",
-    "content": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours."
-  },
-  {
-    "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
-    "date": "Wed, 02 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” Why did Bitcoin fall so hard in November? This post Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    "content": "Bitcoin Magazine GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million GoMining bought the 17 MW Caprock bitcoin mining site in Reeves County, Texas, for $7 million, its first company-owned facility and the first step in a plan to own 300 MW of U.S. capacity. This post GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-    "title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin",
+    "title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
     "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
-    "date": "Wed, 02 Dec 2026",
+    "url": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
+    "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin DTCC, BlackRock and Nasdaq are all moving assets on-chain. This post Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    "content": "Bitcoin Magazine Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears Sixteen bitcoin addresses holding 50 BTC block rewards mined in late 2009 and early 2010 moved their coins into newer address types overnight, hours after U.S. agencies urged a faster move to post-quantum cryptography. This post Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-    "title": "FBI Warns Fake European Investors Are Draining Startups’ Crypto",
+    "title": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023",
     "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
-    "date": "Wed, 02 Dec 2026",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
+    "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine FBI Warns Fake European Investors Are Draining Startups&#8217; Crypto The FBI said scammers posing as European venture capitalists are courting U.S. tech startups for months, then demanding proof of crypto collateral worth at least 10% of the deal and stealing the funds. This post FBI Warns Fake European Investors Are Draining Startups&#8217; Crypto first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    "content": "Bitcoin Magazine Bitcoin Price Sinks Below Average Holder&#8217;s Cost Basis, First Time Since 2023 The bitcoin price fell below its realized price of about $52,850 on Thursday, leaving the average coin underwater for the first time since early 2023. This post Bitcoin Price Sinks Below Average Holder&#8217;s Cost Basis, First Time Since 2023 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-    "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
+    "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
     "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
-    "date": "Wed, 02 Dec 2026",
+    "url": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum",
+    "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets Why are Abu Dhabi and Dubai courting crypto firms? This post BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-    "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
-    "date": "Wed, 02 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine White House and NSA Say AI Isn&#8217;t an Immediate Threat to Cryptography The White House's cyber office, the NSA and CISA said recent AI discoveries affecting some cryptography do not pose an immediate and widespread threat, days after Anthropic released theoretical lattice papers. This post White House and NSA Say AI Isn&#8217;t an Immediate Threat to Cryptography first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    "content": "Bitcoin Magazine Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears Cybersecurity and quantum computing stocks rallied in premarket trading Thursday while bitcoin, Strategy and Coinbase sank, after the NSA and eight tech giants urged a fast move to post-quantum encryption. This post Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
