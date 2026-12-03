@@ -1,11 +1,35 @@
 [
   {
+    "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "content": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure."
+  },
+  {
     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "source": "CoinDesk",
     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
     "date": "Thu, 03 Dec 2026",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "content": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction."
+  },
+  {
+    "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
+    "content": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI."
+  },
+  {
+    "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png",
+    "content": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure."
   },
   {
     "title": "Who gets paid when stablecoins reach Jamaica?",
@@ -32,20 +56,28 @@
     "content": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds."
   },
   {
-    "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg",
-    "content": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
+    "content": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png@png",
+    "content": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight."
+  },
+  {
+    "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+    "date": "Thu, 03 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/satoshi-nakamoto-statue-lugano-gID_7.jpg@png",
+    "content": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI."
   },
   {
     "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
@@ -64,28 +96,20 @@
     "content": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after."
   },
   {
-    "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+    "title": "Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg@png",
-    "content": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Coinbase CEO Brian Armstrong Declares &#8216;Code Red&#8217; on Post-Quantum Protections Coinbase CEO Brian Armstrong told staff the exchange is calling a \"Code Red\" to speed up its post-quantum work, while saying there is no immediate threat to bitcoin or customer funds. This post Coinbase CEO Brian Armstrong Declares &#8216;Code Red&#8217; on Post-Quantum Protections first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+    "title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
     "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg@png",
-    "content": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused."
-  },
-  {
-    "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
-    "content": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact Bitcoin fell more than 10% overnight to its lowest level since August 2024. This post Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
@@ -110,21 +134,5 @@
     "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Before You Sell Bitcoin, Consider More Than the Price SALT Lending CRO Hunter Albright explains why taxes are only one of the costs Bitcoin holders take on when they sell. This post Before You Sell Bitcoin, Consider More Than the Price first appeared on Bitcoin Magazine and is written by Josh Plischke ."
-  },
-  {
-    "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million GoMining bought the 17 MW Caprock bitcoin mining site in Reeves County, Texas, for $7 million, its first company-owned facility and the first step in a plan to own 300 MW of U.S. capacity. This post GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears Sixteen bitcoin addresses holding 50 BTC block rewards mined in late 2009 and early 2010 moved their coins into newer address types overnight, hours after U.S. agencies urged a faster move to post-quantum cryptography. This post Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
