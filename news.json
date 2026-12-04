@@ -1,5 +1,13 @@
 [
   {
+    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg",
+    "content": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation."
+  },
+  {
     "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -32,12 +40,12 @@
     "content": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions."
   },
   {
-    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
     "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
-    "content": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+    "content": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\""
   },
   {
     "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -72,12 +80,20 @@
     "content": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact."
   },
   {
-    "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/brian-armstrong-coinbase-decrypt-style-3-gID_7.jpg@png",
-    "content": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries."
+    "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed Espresso Systems unveiled PQSB, a hash-based method it says lets holders protect bitcoin against quantum and AI-driven attacks today without a protocol change, and confirmed it sent the unusual transaction spotted this week. This post Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+    "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs President Donald Trump signed a permitting law that requires bitcoin miners and data centers to pay the full cost of the grid power and infrastructure they need. This post Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
     "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
@@ -102,21 +118,5 @@
     "date": "Fri, 04 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000 The bitcoin price held near $51,800 on Friday morning after testing $50,000 overnight, as traders weighed record capitulation, an AI stock selloff and the November jobs report. This post Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal Metaplanet revised its capital policy to allow staged sales of about 15% of its bitcoin and withdrew its target of holding 100,000 BTC by the end of 2026. This post Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
   }
 ]
