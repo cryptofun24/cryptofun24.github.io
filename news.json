@@ -1,5 +1,21 @@
 [
   {
+    "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
+    "content": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet."
+  },
+  {
+    "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+    "content": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions."
+  },
+  {
     "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,20 +40,20 @@
     "content": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
   },
   {
-    "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
     "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg",
-    "content": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png@png",
+    "content": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
     "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
+    "content": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows."
   },
   {
     "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
@@ -64,20 +80,12 @@
     "content": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries."
   },
   {
-    "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png@png",
-    "content": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears."
-  },
-  {
-    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
-    "content": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security."
+    "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal Metaplanet revised its capital policy to allow staged sales of about 15% of its bitcoin and withdrew its target of holding 100,000 BTC by the end of 2026. This post Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
     "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
@@ -110,13 +118,5 @@
     "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI Anthropic and other tech giants are pushing a faster shift to post-quantum security. This post Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI first appeared on Bitcoin Magazine and is written by Patrick Green ."
   }
 ]
