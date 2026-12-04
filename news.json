@@ -1,5 +1,21 @@
 [
   {
+    "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg",
+    "content": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems."
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
     "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -22,22 +38,6 @@
     "date": "Fri, 04 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
     "content": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday."
-  },
-  {
-    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png",
-    "content": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said."
-  },
-  {
-    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
-    "content": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
   },
   {
     "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -80,6 +80,30 @@
     "content": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries."
   },
   {
+    "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken TD Cowen analyst Lance Vitanza said there is no public evidence bitcoin's cryptography has been broken, calling quantum risk an urgent migration and governance challenge rather than a binary failure. This post TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+    "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin&#8217;s Curve The Bitcoin Security Consortium said no public result shows a practical attack on secp256k1, even as cryptographer Filippo Valsorda read the NSA's advisory as a warning that 256-bit curves may be broken. This post Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin&#8217;s Curve first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+    "title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000 The bitcoin price held near $51,800 on Friday morning after testing $50,000 overnight, as traders weighed record capitulation, an AI stock selloff and the November jobs report. This post Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
     "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
     "source": "Bitcoin Magazine",
     "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
@@ -94,29 +118,5 @@
     "date": "Fri, 04 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
-  },
-  {
-    "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report The NSA asked OpenAI and Anthropic to pause cryptography research, The New York Times reported, as the FT said the AI findings behind the agency's warning did not break RSA-2048. This post NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
