@@ -1,5 +1,13 @@
 [
   {
+    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png",
+    "content": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said."
+  },
+  {
     "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -32,12 +40,12 @@
     "content": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years."
   },
   {
-    "title": "Trump signs law making data centers pay their own grid costs",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
     "date": "Fri, 04 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg",
-    "content": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+    "content": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support."
   },
   {
     "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
@@ -70,14 +78,6 @@
     "date": "Thu, 03 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
     "content": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security."
-  },
-  {
-    "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png@png",
-    "content": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight."
   },
   {
     "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
