@@ -104,6 +104,22 @@
     "content": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight."
   },
   {
+    "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report The NSA asked OpenAI and Anthropic to pause cryptography research, The New York Times reported, as the FT said the AI findings behind the agency's warning did not break RSA-2048. This post NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+    "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+    "date": "Fri, 04 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
     "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
     "source": "Bitcoin Magazine",
     "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
@@ -126,21 +142,5 @@
     "date": "Thu, 03 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks The bitcoin price slipped back near $52,000 on Thursday afternoon after a late-morning bounce faded, while Strategy, Coinbase and Strive extended steep losses on quantum encryption fears. This post Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears Strive shares fell about 20% Thursday, leading a broad crypto stock selloff that hit Strategy, Coinbase, MARA and Circle as bitcoin crashed on quantum fears. This post Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
-    "date": "Thu, 03 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager UTXO Management locked bitcoin in a post-quantum vault on mainnet using Fireblocks' open-source PQB tool, with MARA mining the transactions through Slipstream. This post UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
