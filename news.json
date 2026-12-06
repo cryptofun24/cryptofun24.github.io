@@ -40,6 +40,14 @@
     "content": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
   },
   {
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-B1-decrypt-style-gID_7.png@png",
+    "content": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade."
+  },
+  {
     "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
     "source": "Decrypt",
     "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
@@ -72,12 +80,12 @@
     "content": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
   },
   {
-    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png@png",
-    "content": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
+    "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
     "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
@@ -110,13 +118,5 @@
     "date": "Sat, 05 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
