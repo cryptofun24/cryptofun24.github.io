@@ -40,6 +40,14 @@
     "content": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
   },
   {
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+    "content": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
+  },
+  {
     "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
     "source": "Decrypt",
     "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
@@ -70,14 +78,6 @@
     "date": "Sat, 05 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png@png",
     "content": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
-  },
-  {
-    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
-    "content": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection."
   },
   {
     "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
