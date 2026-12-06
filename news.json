@@ -1,5 +1,29 @@
 [
   {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+    "title": "Payward wins conditional OCC approval for US national trust bank",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
+    "content": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
+  },
+  {
+    "title": "France’s DeFi liability proposal could leave platforms paying",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
+    "content": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
+  },
+  {
     "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -16,28 +40,12 @@
     "content": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
-    "title": "Binance announces post-quantum upgrade for blockchain security",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
-    "content": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
-  },
-  {
-    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 05 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
-    "content": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
+    "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+    "date": "Sun, 06 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png@png",
+    "content": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do."
   },
   {
     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
@@ -70,14 +78,6 @@
     "date": "Sat, 05 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
     "content": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection."
-  },
-  {
-    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-    "date": "Fri, 04 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png@png",
-    "content": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range."
   },
   {
     "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
