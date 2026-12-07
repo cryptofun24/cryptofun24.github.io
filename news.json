@@ -1,5 +1,13 @@
 [
   {
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Mon, 07 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg",
+    "content": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency."
+  },
+  {
     "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -30,14 +38,6 @@
     "date": "Sun, 06 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
     "content": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
-  },
-  {
-    "title": "France’s DeFi liability proposal could leave platforms paying",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sun, 06 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
-    "content": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
   },
   {
     "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
