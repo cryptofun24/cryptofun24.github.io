@@ -3,9 +3,33 @@
     "title": "Here’s what happened in crypto today",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 12 Dec 2026",
+    "date": "Sun, 13 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+    "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 13 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg",
+    "content": "“For the average citizen, online sports betting is inescapable,” the report said."
+  },
+  {
+    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 13 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg",
+    "content": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
+  },
+  {
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 13 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
+    "content": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
   },
   {
     "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -16,28 +40,12 @@
     "content": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said."
   },
   {
-    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 12 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg",
-    "content": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
-  },
-  {
-    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Sat, 12 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg",
-    "content": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
-  },
-  {
-    "title": "US lawmaker moves to block CFTC’s prediction market framework",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Fri, 11 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png",
-    "content": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
+    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+    "date": "Sun, 13 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png@png",
+    "content": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
   },
   {
     "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
@@ -70,14 +78,6 @@
     "date": "Fri, 11 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
     "content": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
-  },
-  {
-    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-    "date": "Fri, 11 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png@png",
-    "content": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
   },
   {
     "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
