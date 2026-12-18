@@ -1,5 +1,29 @@
 [
   {
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 18 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+    "content": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
+  },
+  {
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 17 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+    "content": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months."
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 17 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
     "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -16,28 +40,20 @@
     "content": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
   },
   {
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
     "date": "Thu, 17 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
-    "content": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+    "content": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff."
   },
   {
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
     "date": "Thu, 17 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
-    "content": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors."
-  },
-  {
-    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 17 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
-    "content": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
+    "content": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
   },
   {
     "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
@@ -64,20 +80,12 @@
     "content": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force."
   },
   {
-    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+    "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
     "date": "Thu, 17 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
-    "content": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point."
-  },
-  {
-    "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-    "date": "Thu, 17 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
-    "content": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
@@ -110,13 +118,5 @@
     "date": "Thu, 17 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "&#9654; Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-    "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-    "date": "Thu, 17 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.” This post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
