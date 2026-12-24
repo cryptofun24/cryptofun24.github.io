@@ -1,5 +1,13 @@
 [
   {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Wed, 23 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
     "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -32,12 +40,20 @@
     "content": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation."
   },
   {
-    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
     "date": "Wed, 23 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg",
-    "content": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg@png",
+    "content": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+  },
+  {
+    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "date": "Wed, 23 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
+    "content": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
   },
   {
     "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -64,20 +80,20 @@
     "content": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom."
   },
   {
-    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+    "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
     "date": "Wed, 23 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg@png",
-    "content": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+    "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
     "date": "Wed, 23 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-decrypt-style-03-gID_7.jpg@png",
-    "content": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
@@ -102,21 +118,5 @@
     "date": "Wed, 23 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and national security. This post House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-    "date": "Wed, 23 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027. This post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-    "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-    "date": "Wed, 23 Dec 2026",
-    "image": "https://www.youtube.com/embed/Ln1nrQJQg_Y",
-    "content": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027. This post Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   }
 ]
