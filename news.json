@@ -1,10 +1,34 @@
 [
   {
-    "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 25 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
+    "content": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 25 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 25 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png",
+    "content": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
+  },
+  {
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Fri, 25 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP893M880AZ419NCAGB8D6T/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640-960x640.webp",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png",
     "content": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
   },
   {
@@ -16,28 +40,20 @@
     "content": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
     "date": "Fri, 25 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
+    "content": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
   },
   {
-    "title": "6 of the biggest crypto security questions this year",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
     "date": "Fri, 25 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg",
-    "content": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
-  },
-  {
-    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 24 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
-    "content": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Doge4-gID_7.png@png",
+    "content": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
   },
   {
     "title": "The Best AI Large Language Models of 2026",
@@ -64,20 +80,12 @@
     "content": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide."
   },
   {
-    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-    "date": "Wed, 23 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg@png",
-    "content": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
-  },
-  {
-    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-    "date": "Wed, 23 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
-    "content": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
+    "title": "Bitcoin: The Fed Stole Christmas",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+    "date": "Fri, 25 Dec 2026",
+    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
+    "content": "&#9654; Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
     "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
@@ -110,13 +118,5 @@
     "date": "Wed, 23 Dec 2026",
     "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
     "content": "&#9654; Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-    "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-    "source": "Bitcoin Magazine",
-    "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-    "date": "Wed, 23 Dec 2026",
-    "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=600&auto=format&fit=crop&q=80",
-    "content": "&#9654; Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green ."
   }
 ]
