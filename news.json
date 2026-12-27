@@ -1,5 +1,13 @@
 [
   {
+    "title": "The $10B question: Where is crypto safe after 2026?",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Sun, 27 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
+    "content": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+  },
+  {
     "title": "The West is building walls. Build your plan B first",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -32,12 +40,20 @@
     "content": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
   },
   {
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Fri, 25 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
-    "content": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+    "title": "The Year in Gaming 2026: AI Changes the Game",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+    "date": "Sun, 27 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/gaming-decrypt-style-gID_7.jpg@png",
+    "content": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+  },
+  {
+    "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+    "date": "Sun, 27 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png@png",
+    "content": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
   },
   {
     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -62,22 +78,6 @@
     "date": "Fri, 25 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg@png",
     "content": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
-  },
-  {
-    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-    "date": "Fri, 25 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
-    "content": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
-  },
-  {
-    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-    "date": "Fri, 25 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Doge4-gID_7.png@png",
-    "content": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
   },
   {
     "title": "Bitcoin: The Fed Stole Christmas",
