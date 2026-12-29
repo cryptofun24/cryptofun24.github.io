@@ -1,5 +1,13 @@
 [
   {
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Tue, 29 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg",
+    "content": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins."
+  },
+  {
     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -30,14 +38,6 @@
     "date": "Mon, 28 Dec 2026",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
     "content": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
-  },
-  {
-    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Mon, 28 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png",
-    "content": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
   },
   {
     "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
