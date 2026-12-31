@@ -8,36 +8,44 @@
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
-    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 31 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
-    "content": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg",
+    "content": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks."
   },
   {
-    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Thu, 31 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
-    "content": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg",
+    "content": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
   },
   {
-    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Wed, 30 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg",
-    "content": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures."
+    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 31 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
+    "content": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
   },
   {
-    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Wed, 30 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg",
-    "content": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach."
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Thu, 31 Dec 2026",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
+    "content": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
+  },
+  {
+    "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+    "date": "Thu, 31 Dec 2026",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-02-gID_7.png@png",
+    "content": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
   },
   {
     "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -70,14 +78,6 @@
     "date": "Wed, 30 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png@png",
     "content": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
-  },
-  {
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-    "date": "Wed, 30 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase-phone-decrypt-style-01-gID_7.png@png",
-    "content": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
   },
   {
     "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
