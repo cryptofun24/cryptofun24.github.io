@@ -1,43 +1,67 @@
 [
   {
-    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "title": "Where crypto’s biggest predictions went wrong in 2026",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "date": "Fri, 01 Jan 2027",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg",
-    "content": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png",
+    "content": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
   },
   {
-    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 31 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
-    "content": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead."
+    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg",
+    "content": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
   },
   {
-    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
     "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 31 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
-    "content": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
-  },
-  {
-    "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 31 Dec 2026",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-    "content": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg",
+    "content": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%."
   },
   {
     "title": "Here’s what happened in crypto today",
     "source": "CoinTelegraph",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "date": "Thu, 31 Dec 2026",
+    "date": "Fri, 01 Jan 2027",
     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "source": "CoinTelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp",
+    "content": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+  },
+  {
+    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg@png",
+    "content": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now."
+  },
+  {
+    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png@png",
+    "content": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free."
+  },
+  {
+    "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+    "date": "Fri, 01 Jan 2027",
+    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/crystal-ball-decrypt-style-gID_7.jpg@png",
+    "content": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
   },
   {
     "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
@@ -54,30 +78,6 @@
     "date": "Thu, 31 Dec 2026",
     "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg@png",
     "content": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
-  },
-  {
-    "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-    "date": "Thu, 31 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-02-gID_7.png@png",
-    "content": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
-  },
-  {
-    "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-    "date": "Wed, 30 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/08/meta-logo-decrypt-style-02-gID_7.jpg@png",
-    "content": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
-  },
-  {
-    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-    "source": "Decrypt",
-    "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-    "date": "Wed, 30 Dec 2026",
-    "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/09/math-problems-AI-gID_4.jpg@png",
-    "content": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof."
   },
   {
     "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
